@@ -1,0 +1,24 @@
+{
+	"compilerOptions": {
+	  "target": "ESNext",                       // modern JS
+	  "module": "ESNext",                       // needed for Vite
+	  "moduleResolution": "Bundler",            // required for Vite
+	  "lib": ["DOM", "ESNext"],                 // DOM + latest JS features
+	  "strict": true,                           // strict typing is good!
+	  "esModuleInterop": true,                  // allows mixing imports
+	  "skipLibCheck": true,                     // faster builds
+	  "allowSyntheticDefaultImports": true,     // makes import smoother
+	  "forceConsistentCasingInFileNames": true, // optional, prevents subtle bugs
+	  "isolatedModules": true,                  // needed for Vite + TS
+	  "resolveJsonModule": true,                // allow importing JSON
+	  "noEmit": true,                           // Vite handles emitting
+	  "baseUrl": ".",
+	  "paths": {
+      	"@shared/*": ["../shared/*"]
+      },
+	  "types": ["vite/client"]
+	},
+	"include": ["src/**/*.ts", "../public", "src/types", "../backend/src/game/Collidable/Obstacle.ts", "../shared/interfaces/IBall.ts", "../shared/abstract/APongTable.ts", "src/screens/Game/Maps.ts", "src/screens/Game/MaterialFactory.ts", "../shared/interfaces/IMesh.ts", "../shared/utils/array.extensions.ts", "../shared/utils/DependentValue.ts", "src/screens/Game/Abstract/DisposableImpostor.ts", "src/screens/Game/Abstract/DisposableMesh.ts", "../shared/utils/ObservableList.ts", "src/screens/Game/Zone.ts", "src/screens/Game/Inventory.ts", "src/screens/Game/ClientPaddle.ts"],
+	"exclude": ["node_modules", "dist"]
+  }
+  
